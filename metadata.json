@@ -1,0 +1,6 @@
+{
+  "name": "Aether Chat & Collaboration Platform",
+  "description": "Secure, real-time messaging, WebRTC video calling, collaborative whiteboard, 8-digit secure code file sharing, and Google Drive backup.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
